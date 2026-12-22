@@ -1,0 +1,71 @@
+.main {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #1b181d;
+}
+
+.title {
+
+}
+
+.rift-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    border: 1px solid #fff;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #2c2c2c;
+    width: 80%;
+    gap: 10px;
+}
+
+.champion-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height: 100%;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    background-color: #2c2c2c;
+    overflow: hidden;
+}
+
+.champion-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+
+.champion-abilities {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.ability-button {
+    width: 100%;
+    height: 50px;
+    background-color: #2c2c2c;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
