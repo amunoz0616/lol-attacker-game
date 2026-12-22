@@ -6,9 +6,19 @@
   <div class="champion-container">  
     <img src="draven-loopityloop.gif" alt="Draven" class="champion-image">
     <div class="champion-info">
-      <h2 class="champion-name">{{Draven.name}}</h2>
-      <p class="champion-health">{{Draven.health}}</p>
-      <p class="champion-mana">{{Draven.mana}}</p>
+      <div class="champion-health-bar">
+          <div class="champion-health-bar-fill" style="width: {{Draven.health}}%; background-color: green;">
+            <p class="champion-health-bar-fill-text">{{Draven.health}}</p>
+          </div>
+       
+      </div>
+
+      <div class="champion-mana-bar">
+        <div class="champion-mana-bar-fill" style="width: {{Draven.mana}}%; background-color: blue;">
+          <p class="champion-mana-bar-fill-text">{{Draven.mana}}</p>
+          </div>
+        </div>
+  
       <div class="champion-abilities">
         @for (ability of Draven.abilities; track ability.id) {
           <button class="ability-button"><img src="{{ability.image}}" alt="{{ability.name}}" class="ability-image">{{ability.name}}</button>

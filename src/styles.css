@@ -10,3 +10,10 @@ body {
 html {
     font-family: 'Roboto', sans-serif;
 }
+
+
+button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
